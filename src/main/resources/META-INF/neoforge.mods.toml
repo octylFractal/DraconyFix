@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MPL-2.0"
+
+[[mods]]
+modId = "${modId}"
+version = "${modVersion}"
+displayName = "DraconyFix"
+authors = "octylFractal"
+description = '''
+Applies various performance improvements or bug fixes that I found useful in my modded servers.
+'''
+
+[[mixins]]
+config = "${modId}.mixins.json"
+
+[[dependencies.${modId}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoVersion},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${modId}]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[${minecraftVersion},${nextMajorMinecraftVersion})"
+ordering = "NONE"
+side = "BOTH"
